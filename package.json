@@ -1,0 +1,11 @@
+{
+  "name": "orderbook",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:api": "bun run --cwd apps/api dev",
+    "dev:web": "bun run --cwd apps/web dev",
+    "dev": "bun run dev:api & bun run dev:web",
+    "test:e2e": "bun run --cwd apps/api test:e2e"
+  }
+}
